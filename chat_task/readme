@@ -1,0 +1,3 @@
+1- start the backend server by using "node index.js". Backend server should now be started at port 5001.
+2 - start the frontend by running "npm run dev". Frontend server should now be started at port 5173.
+3 - I am also sending env file for easier deployment.

@@ -1,0 +1,2 @@
+1- start the backend server by using "node index.js". Backend server should now be started at port 3000.
+2 - I am also sending env file for easier deployment.
